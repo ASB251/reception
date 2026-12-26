@@ -1,0 +1,2864 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md. Abdullah Sheikh ♥ Sumiya Afrin Liya — Wedding Salami Registry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS — CRYSTAL BRIDAL GLASS & ROYAL VELVET GALA DARK MODE
+       ========================================================================== */
+    :root {
+      --bg-base: #FBF4EA;
+      --glass-card: rgba(255, 251, 245, 0.54);
+      --glass-strong: rgba(255, 252, 247, 0.72);
+      --glass-inner: rgba(255, 250, 243, 0.56);
+      --glass-input: rgba(255, 253, 250, 0.76);
+      --glass-border: rgba(255, 255, 255, 0.78);
+      --gold-border: rgba(200, 155, 60, 0.38);
+      --gold-border-strong: rgba(200, 155, 60, 0.65);
+      --glass-shadow:
+        0 20px 50px rgba(110, 22, 38, 0.10),
+        inset 0 1px 1px rgba(255, 255, 255, 0.92),
+        inset 0 -1px 0 rgba(200, 155, 60, 0.22);
+      --glass-shadow-sm:
+        0 10px 26px rgba(110, 22, 38, 0.08),
+        inset 0 1px 1px rgba(255, 255, 255, 0.85);
+
+      --crimson: #8C162A;
+      --crimson-bright: #B5223B;
+      --crimson-soft: rgba(140, 22, 42, 0.10);
+      --gold: #C89B3C;
+      --gold-light: #E6C36A;
+      --gold-soft: rgba(200, 155, 60, 0.16);
+
+      --text-primary: #271116;
+      --text-secondary: #5D4147;
+      --text-muted: #8A6E74;
+
+      --radius-xl: 22px;
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-pill: 999px;
+
+      --font-display: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+      --font-bn-serif: 'Noto Serif Bengali', 'Hind Siliguri', serif;
+      --font-sans: 'Plus Jakarta Sans', 'Hind Siliguri', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-bn: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+      --ease-glide: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    [data-theme="dark"] {
+      --bg-base: #16070B;
+      --glass-card: rgba(38, 13, 20, 0.56);
+      --glass-strong: rgba(46, 16, 25, 0.72);
+      --glass-inner: rgba(28, 9, 15, 0.58);
+      --glass-input: rgba(24, 8, 13, 0.72);
+      --glass-border: rgba(226, 185, 95, 0.28);
+      --gold-border: rgba(226, 185, 95, 0.28);
+      --gold-border-strong: rgba(230, 195, 106, 0.56);
+      --glass-shadow:
+        0 22px 55px rgba(0, 0, 0, 0.48),
+        inset 0 1px 0 rgba(255, 235, 195, 0.16),
+        inset 0 -1px 0 rgba(226, 185, 95, 0.14);
+      --glass-shadow-sm:
+        0 12px 30px rgba(0, 0, 0, 0.40),
+        inset 0 1px 0 rgba(255, 235, 195, 0.12);
+
+      --crimson: #C92A45;
+      --crimson-bright: #E4425E;
+      --crimson-soft: rgba(228, 66, 94, 0.18);
+      --gold: #E6C36A;
+      --gold-light: #F6DF9F;
+      --gold-soft: rgba(230, 195, 106, 0.15);
+
+      --text-primary: #FBF3E8;
+      --text-secondary: #D7C1C6;
+      --text-muted: #9E838A;
+    }
+
+    /* ==========================================================================
+       2. RESET & FULL-VIEWPORT 100dvh LOCK
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100dvh;
+      width: 100%;
+      overflow: hidden;
+      font-family: var(--font-sans);
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      line-height: 1.42;
+      transition: background-color 0.38s ease, color 0.38s ease;
+    }
+
+    .tabular { font-variant-numeric: tabular-nums; }
+    button, input { font-family: inherit; color: inherit; }
+    button { border: none; background: none; cursor: pointer; }
+
+    /* ==========================================================================
+       3. LUSH MULTI-LAYERED BRIDAL BACKDROP (SO GLASSMORPHISM TRULY SHINES)
+       ========================================================================== */
+    .backdrop-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    /* Drifting aurora mesh orbs */
+    .aurora-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(76px);
+      animation: orbFloat 20s ease-in-out infinite alternate;
+    }
+
+    .orb-crimson {
+      width: 52vw;
+      height: 52vw;
+      top: -18vw;
+      left: -12vw;
+      background: radial-gradient(circle, rgba(181, 34, 59, 0.22) 0%, rgba(140, 22, 42, 0.08) 48%, transparent 72%);
+    }
+
+    .orb-gold {
+      width: 50vw;
+      height: 50vw;
+      bottom: -20vw;
+      right: -10vw;
+      background: radial-gradient(circle, rgba(230, 195, 106, 0.34) 0%, rgba(200, 155, 60, 0.14) 50%, transparent 72%);
+      animation-delay: -6s;
+    }
+
+    .orb-rose {
+      width: 40vw;
+      height: 40vw;
+      top: 24%;
+      left: 34%;
+      background: radial-gradient(circle, rgba(224, 120, 138, 0.22) 0%, rgba(230, 195, 106, 0.12) 52%, transparent 74%);
+      animation-delay: -11s;
+    }
+
+    .orb-ruby-tr {
+      width: 34vw;
+      height: 34vw;
+      top: -8vw;
+      right: 6vw;
+      background: radial-gradient(circle, rgba(181, 34, 59, 0.16) 0%, transparent 70%);
+      animation-delay: -15s;
+    }
+
+    [data-theme="dark"] .orb-crimson {
+      background: radial-gradient(circle, rgba(181, 34, 59, 0.38) 0%, rgba(110, 16, 34, 0.14) 50%, transparent 72%);
+    }
+    [data-theme="dark"] .orb-gold {
+      background: radial-gradient(circle, rgba(230, 195, 106, 0.24) 0%, rgba(176, 126, 36, 0.09) 50%, transparent 72%);
+    }
+    [data-theme="dark"] .orb-rose {
+      background: radial-gradient(circle, rgba(154, 24, 50, 0.28) 0%, rgba(200, 155, 60, 0.10) 54%, transparent 74%);
+    }
+
+    @keyframes orbFloat {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(3.2vw, 2.8vh) scale(1.09); }
+    }
+
+    /* Large Translucent Bengali Alpana / Mandala Motifs behind glass */
+    .mandala-bg {
+      position: absolute;
+      opacity: 0.22;
+      color: var(--gold);
+    }
+
+    [data-theme="dark"] .mandala-bg {
+      opacity: 0.16;
+    }
+
+    .mandala-tl {
+      top: -110px;
+      left: -110px;
+      width: 420px;
+      height: 420px;
+      animation: slowSpin 90s linear infinite;
+    }
+
+    .mandala-br {
+      bottom: -120px;
+      right: -110px;
+      width: 460px;
+      height: 460px;
+      animation: slowSpin 110s linear infinite reverse;
+    }
+
+    .mandala-center {
+      top: 50%;
+      left: 50%;
+      width: 560px;
+      height: 560px;
+      transform: translate(-50%, -50%);
+      opacity: 0.11;
+      color: var(--crimson);
+    }
+
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* Subtle ambient golden sparkles */
+    .sparkle-layer {
+      position: absolute;
+      inset: 0;
+    }
+
+    .sparkle-dot {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--gold-light);
+      box-shadow: 0 0 10px var(--gold-light);
+      opacity: 0;
+      animation: twinkle 6s ease-in-out infinite;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0; transform: translateY(0) scale(0.6); }
+      50% { opacity: 0.72; transform: translateY(-14px) scale(1.15); }
+    }
+
+    #celebrationCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    /* ==========================================================================
+       4. BALANCED WIDE APP SHELL — SLIM EQUAL MARGINS ALL 4 SIDES
+       ========================================================================== */
+    .app-shell {
+      position: relative;
+      z-index: 1;
+      width: 95vw;
+      max-width: 1420px;
+      height: calc(100dvh - 18px);
+      margin: 9px auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      overflow: hidden;
+    }
+
+    /* True Crystal Glass Panel */
+    .glass-panel {
+      position: relative;
+      background: var(--glass-card);
+      backdrop-filter: blur(22px) saturate(165%);
+      -webkit-backdrop-filter: blur(22px) saturate(165%);
+      border: 1.5px solid var(--glass-border);
+      box-shadow: var(--glass-shadow);
+      border-radius: var(--radius-xl);
+    }
+
+    /* Ornamental Gold Bridal Corner Filigree on Main Glass Cards */
+    .card-corner {
+      position: absolute;
+      width: 28px;
+      height: 28px;
+      pointer-events: none;
+      opacity: 0.72;
+      z-index: 2;
+    }
+    .card-corner.tl { top: 10px; left: 10px; }
+    .card-corner.tr { top: 10px; right: 10px; transform: scaleX(-1); }
+    .card-corner.bl { bottom: 10px; left: 10px; transform: scaleY(-1); }
+    .card-corner.br { bottom: 10px; right: 10px; transform: scale(-1); }
+
+    /* ==========================================================================
+       5. PROMINENT CENTERED WEDDING MASTHEAD HEADER
+       ========================================================================== */
+    .masthead {
+      flex-shrink: 0;
+      padding: 10px 20px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 14px;
+      z-index: 40;
+    }
+
+    .masthead-left {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .masthead-center {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-width: 0;
+    }
+
+    .masthead-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-bn);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+
+    .eyebrow-line {
+      width: 22px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold));
+    }
+    .eyebrow-line.r {
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+
+    .couple-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.18rem, 1.75vw, 1.52rem);
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: 0.01em;
+      line-height: 1.18;
+      white-space: nowrap;
+      margin-top: 2px;
+    }
+
+    .couple-title .heart {
+      color: var(--crimson-bright);
+      display: inline-block;
+      margin: 0 6px;
+      font-size: 0.92em;
+      filter: drop-shadow(0 0 6px rgba(181, 34, 59, 0.35));
+    }
+
+    .masthead-right {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 7px;
+      flex-wrap: nowrap;
+    }
+
+    /* Operator Nav Pill Toggle */
+    .nav-segment {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
+      border-radius: var(--radius-pill);
+      background: var(--glass-inner);
+      border: 1px solid var(--gold-border);
+      gap: 3px;
+    }
+
+    .nav-pill {
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      font-family: var(--font-bn);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      transition: all 0.25s var(--ease-glide);
+      white-space: nowrap;
+    }
+
+    .nav-pill.active {
+      background: linear-gradient(135deg, var(--crimson-bright), var(--crimson));
+      color: #FFFDF9;
+      box-shadow: 0 5px 14px rgba(140, 22, 42, 0.32);
+    }
+
+    /* Compact Glass Header Controls */
+    .g-pill {
+      height: 33px;
+      padding: 0 11px;
+      border-radius: var(--radius-pill);
+      background: var(--glass-strong);
+      border: 1px solid var(--gold-border);
+      box-shadow: var(--glass-shadow-sm);
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .g-pill:hover {
+      border-color: var(--gold);
+      transform: translateY(-1px);
+    }
+
+    .g-pill.sq {
+      width: 33px;
+      padding: 0;
+      font-size: 0.88rem;
+    }
+
+    .g-pill.accent {
+      background: linear-gradient(135deg, rgba(200, 155, 60, 0.22), rgba(140, 22, 42, 0.14));
+      border-color: var(--gold-border-strong);
+      color: var(--crimson);
+    }
+
+    [data-theme="dark"] .g-pill.accent { color: var(--gold-light); }
+
+    .sync-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #10B981;
+      display: inline-block;
+    }
+    .sync-dot.busy {
+      background: var(--gold);
+      animation: pulseDot 0.9s infinite;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.75); }
+    }
+
+    /* Dedicated 2nd Screen Broadcast Badges */
+    .broadcast-only { display: none !important; }
+
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, rgba(181, 34, 59, 0.16), rgba(200, 155, 60, 0.16));
+      border: 1px solid var(--gold-border-strong);
+      color: var(--crimson);
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+    }
+
+    [data-theme="dark"] .live-badge { color: var(--gold-light); }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #E02424;
+      box-shadow: 0 0 10px #E02424;
+      animation: pulseDot 1.4s infinite;
+    }
+
+    .guest-count-pill {
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      background: var(--glass-strong);
+      border: 1px solid var(--gold-border);
+      font-family: var(--font-bn);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    /* Clean 2nd Screen Mode Overrides */
+    body.clean-display .operator-only { display: none !important; }
+    body.clean-display .broadcast-only { display: inline-flex !important; }
+
+    .ghost-exit {
+      display: none;
+      position: fixed;
+      bottom: 10px;
+      right: 12px;
+      z-index: 400;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      gap: 6px;
+    }
+    body.clean-display .ghost-exit { display: flex; }
+    .ghost-exit:hover { opacity: 0.92; }
+
+    /* ==========================================================================
+       6. MAIN STAGE — FILLS REMAINING 100dvh EXACTLY
+       ========================================================================== */
+    .stage {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .view-pane {
+      display: none;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .view-pane.active {
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ==========================================================================
+       7. VIEW 1: ENTRY DESK — CENTERED 820px -> EQUAL-HEIGHT 46% / 54% SPLIT
+       ========================================================================== */
+    .entry-stage {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+      transition: all 0.65s var(--ease-glide);
+    }
+
+    .entry-form-col {
+      width: min(820px, 100%);
+      max-height: 100%;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      transition: width 0.65s var(--ease-glide), height 0.65s var(--ease-glide);
+    }
+
+    .entry-spotlight-col {
+      width: 0;
+      height: 100%;
+      opacity: 0;
+      overflow: hidden;
+      transform: translateX(36px) scale(0.98);
+      pointer-events: none;
+      display: flex;
+      transition: width 0.65s var(--ease-glide),
+                  opacity 0.5s ease 0.1s,
+                  transform 0.65s var(--ease-glide) 0.05s;
+    }
+
+    .entry-stage.is-split {
+      align-items: stretch;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .entry-stage.is-split .entry-form-col {
+      width: calc(46% - 9px);
+      height: 100%;
+    }
+
+    .entry-stage.is-split .entry-spotlight-col {
+      width: calc(54% - 9px);
+      opacity: 1;
+      overflow: visible;
+      transform: translateX(0) scale(1);
+      pointer-events: auto;
+    }
+
+    .form-card {
+      width: 100%;
+      height: 100%;
+      padding: 22px 28px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .welcome-ribbon {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      align-self: center;
+      padding: 4px 16px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, rgba(140, 22, 42, 0.11), rgba(200, 155, 60, 0.18));
+      border: 1px solid var(--gold-border-strong);
+      font-family: var(--font-bn);
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--crimson);
+      margin-bottom: 10px;
+    }
+
+    [data-theme="dark"] .welcome-ribbon { color: var(--gold-light); }
+
+    .form-header {
+      text-align: center;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--gold-border);
+    }
+
+    .form-title {
+      font-family: var(--font-bn-serif);
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--crimson);
+      line-height: 1.2;
+    }
+
+    [data-theme="dark"] .form-title { color: var(--gold-light); }
+
+    .form-subtitle {
+      font-family: var(--font-bn);
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      margin-top: 3px;
+    }
+
+    /* Compact 2-Column Side-by-Side Form Grid */
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 13px 16px;
+      margin-bottom: 11px;
+    }
+
+    .field-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-family: var(--font-bn);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 5px;
+    }
+
+    .field-label .en {
+      font-family: var(--font-sans);
+      font-size: 0.69rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .field-input {
+      width: 100%;
+      padding: 10px 13px;
+      border-radius: var(--radius-md);
+      border: 1.2px solid var(--gold-border);
+      background: var(--glass-input);
+      color: var(--text-primary);
+      font-size: 0.92rem;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .field-input::placeholder { color: var(--text-muted); opacity: 0.78; }
+
+    .field-input:focus {
+      border-color: var(--crimson);
+      box-shadow: 0 0 0 3px var(--crimson-soft);
+      background: var(--glass-strong);
+    }
+
+    .amount-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .taka-sign {
+      position: absolute;
+      left: 13px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--crimson);
+      pointer-events: none;
+    }
+
+    [data-theme="dark"] .taka-sign { color: var(--gold); }
+
+    .amount-wrap .field-input {
+      padding-left: 33px;
+      font-size: 1.06rem;
+      font-weight: 700;
+    }
+
+    /* Quick-Fill Chips */
+    .quick-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 13px;
+    }
+
+    .q-chip {
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--gold-border);
+      background: var(--glass-strong);
+      color: var(--text-secondary);
+      font-family: var(--font-bn);
+      font-size: 0.77rem;
+      font-weight: 700;
+      transition: all 0.18s ease;
+    }
+
+    .q-chip:hover {
+      border-color: var(--crimson);
+      color: var(--crimson);
+      background: var(--crimson-soft);
+      transform: translateY(-1px);
+    }
+
+    [data-theme="dark"] .q-chip:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+
+    /* Real-Time Red-to-Green Honor Meter */
+    .meter-card {
+      padding: 12px 15px;
+      border-radius: var(--radius-lg);
+      background: var(--glass-inner);
+      border: 1px solid var(--gold-border);
+      margin-bottom: 15px;
+    }
+
+    .meter-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 7px;
+    }
+
+    .meter-caption {
+      font-family: var(--font-bn);
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .meter-pill {
+      padding: 3px 12px;
+      border-radius: var(--radius-pill);
+      font-family: var(--font-bn);
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: var(--glass-strong);
+      border: 1px solid var(--gold-border);
+      transition: all 0.22s ease;
+    }
+
+    .meter-track-wrap {
+      position: relative;
+      padding: 7px 0;
+    }
+
+    .meter-track {
+      height: 8px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(90deg, #E02424 0%, #F59E0B 26%, #EAB308 50%, #14B8A6 76%, #10B981 100%);
+      opacity: 0.26;
+    }
+
+    .meter-fill {
+      position: absolute;
+      top: 7px;
+      left: 0;
+      height: 8px;
+      width: 0%;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(90deg, #E02424 0%, #F59E0B 26%, #EAB308 50%, #14B8A6 76%, #10B981 100%);
+      background-size: 620px 100%;
+      transition: width 0.25s var(--ease-glide);
+    }
+
+    .meter-thumb {
+      position: absolute;
+      top: 50%;
+      left: 0%;
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      border: 3.5px solid #E02424;
+      transform: translate(-50%, -50%);
+      box-shadow: 0 0 0 4px rgba(224, 36, 36, 0.24);
+      transition: left 0.25s var(--ease-glide), border-color 0.25s ease, box-shadow 0.25s ease;
+      opacity: 0;
+    }
+
+    .meter-thumb.show { opacity: 1; }
+
+    .meter-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-bn);
+      font-size: 0.67rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    .meter-hint {
+      margin-top: 6px;
+      font-family: var(--font-bn);
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+    .meter-hint strong { color: var(--text-primary); }
+
+    /* Buttons */
+    .btn-submit {
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--crimson-bright) 0%, var(--crimson) 68%, #A76F24 100%);
+      color: #FFFDF9;
+      font-family: var(--font-bn);
+      font-size: 0.96rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      box-shadow: 0 12px 26px -8px rgba(140, 22, 42, 0.48);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.22s var(--ease-glide), box-shadow 0.22s ease;
+    }
+
+    .btn-submit::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 55%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 236, 184, 0.36), transparent);
+      transform: skewX(-20deg);
+      transition: left 0.6s ease;
+    }
+
+    .btn-submit:hover {
+      transform: translateY(-1.5px);
+      box-shadow: 0 16px 30px -8px rgba(140, 22, 42, 0.58);
+    }
+    .btn-submit:hover::after { left: 140%; }
+
+    .btn-gold {
+      padding: 10px 18px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, #E6C36A, #C29132);
+      color: #231108;
+      font-family: var(--font-bn);
+      font-size: 0.86rem;
+      font-weight: 700;
+      box-shadow: 0 8px 20px -6px rgba(194, 145, 50, 0.50);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: all 0.2s ease;
+    }
+    .btn-gold:hover { transform: translateY(-1px); filter: brightness(1.05); }
+
+    .btn-ghost {
+      padding: 9px 15px;
+      border-radius: var(--radius-md);
+      border: 1.2px solid var(--gold-border-strong);
+      background: var(--glass-strong);
+      color: var(--text-primary);
+      font-family: var(--font-bn);
+      font-size: 0.84rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .btn-ghost:hover {
+      border-color: var(--crimson);
+      color: var(--crimson);
+    }
+    [data-theme="dark"] .btn-ghost:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+
+    /* ==========================================================================
+       8. CONGRATULATION SPOTLIGHT PANEL (EQUAL HEIGHT, SHARED ACROSS BOTH VIEWS)
+       ========================================================================== */
+    .spotlight-card {
+      width: 100%;
+      height: 100%;
+      padding: 24px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .spotlight-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 10%, var(--gold-soft), transparent 58%);
+      pointer-events: none;
+    }
+
+    .spot-ribbon {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 4px 16px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, rgba(140, 22, 42, 0.12), rgba(200, 155, 60, 0.18));
+      border: 1px solid var(--gold-border-strong);
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      position: relative;
+      z-index: 1;
+    }
+    [data-theme="dark"] .spot-ribbon { color: var(--gold-light); }
+
+    .crest-halo {
+      width: 104px;
+      height: 104px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle, var(--gold-soft) 0%, transparent 72%);
+      margin: 10px 0 6px;
+      animation: floatCrest 3.6s ease-in-out infinite;
+      position: relative;
+      z-index: 1;
+    }
+
+    @keyframes floatCrest {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    .spot-heading {
+      font-family: var(--font-bn-serif);
+      font-size: clamp(1.65rem, 2.5vw, 2.2rem);
+      font-weight: 700;
+      color: var(--crimson);
+      line-height: 1.14;
+      position: relative;
+      z-index: 1;
+    }
+    [data-theme="dark"] .spot-heading { color: var(--gold-light); }
+
+    .spot-sub {
+      font-family: var(--font-bn);
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      margin-top: 3px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .tier-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 10px;
+      padding: 5px 18px;
+      border-radius: var(--radius-pill);
+      font-family: var(--font-bn);
+      font-size: 0.84rem;
+      font-weight: 700;
+      border: 1.2px solid var(--gold-border-strong);
+      position: relative;
+      z-index: 1;
+    }
+
+    .tb-honored  { background: rgba(140, 22, 42, 0.10); color: #8C162A; }
+    .tb-bronze   { background: rgba(200, 75, 49, 0.14); color: #A63A22; border-color: rgba(200, 75, 49, 0.45); }
+    .tb-silver   { background: rgba(148, 163, 184, 0.18); color: #475569; border-color: rgba(148, 163, 184, 0.55); }
+    .tb-gold     { background: rgba(212, 175, 55, 0.20); color: #8A6510; border-color: rgba(212, 175, 55, 0.6); }
+    .tb-platinum { background: rgba(14, 165, 164, 0.16); color: #0F766E; border-color: rgba(14, 165, 164, 0.55); }
+    .tb-diamond  { background: linear-gradient(135deg, rgba(16, 185, 129, 0.18), rgba(230, 195, 106, 0.24)); color: #047857; border-color: #10B981; }
+
+    [data-theme="dark"] .tb-honored  { color: #F5B5C0; }
+    [data-theme="dark"] .tb-bronze   { color: #F2AE9B; }
+    [data-theme="dark"] .tb-silver   { color: #E2E8F0; }
+    [data-theme="dark"] .tb-gold     { color: #F8DF95; }
+    [data-theme="dark"] .tb-platinum { color: #99F6E4; }
+    [data-theme="dark"] .tb-diamond  { color: #A7F3D0; }
+
+    /* Inner Frosted Guest Details Card */
+    .spot-guest-card {
+      width: 100%;
+      margin-top: 16px;
+      padding: 16px 20px;
+      border-radius: var(--radius-lg);
+      background: var(--glass-inner);
+      border: 1.2px solid var(--gold-border);
+      box-shadow: var(--glass-shadow-sm);
+      text-align: left;
+      position: relative;
+      z-index: 1;
+    }
+
+    .spot-guest-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding-bottom: 11px;
+      border-bottom: 1px solid var(--gold-border);
+    }
+
+    .spot-guest-name {
+      font-family: var(--font-display);
+      font-size: clamp(1.38rem, 2.1vw, 1.78rem);
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.16;
+    }
+
+    .spot-guest-amount {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 2.3vw, 2rem);
+      font-weight: 700;
+      color: var(--crimson);
+      white-space: nowrap;
+    }
+    [data-theme="dark"] .spot-guest-amount { color: var(--gold-light); }
+
+    .spot-meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      padding-top: 11px;
+    }
+
+    .spot-meta-label {
+      font-size: 0.67rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .spot-meta-val {
+      font-family: var(--font-bn);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-top: 2px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .spot-nudge {
+      width: 100%;
+      margin-top: 13px;
+      padding: 10px 15px;
+      border-radius: var(--radius-md);
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-border-strong);
+      font-family: var(--font-bn);
+      font-size: 0.86rem;
+      color: var(--text-primary);
+      position: relative;
+      z-index: 1;
+    }
+
+    .spot-actions {
+      width: 100%;
+      margin-top: 14px;
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      position: relative;
+      z-index: 1;
+    }
+    .spot-actions > button { flex: 1; }
+
+    .spot-blessing-footer {
+      margin-top: 16px;
+      padding-top: 12px;
+      width: 100%;
+      border-top: 1px solid var(--gold-border);
+      font-family: var(--font-bn-serif);
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ==========================================================================
+       9. VIEW 2: HONOR BOARD & 2ND SCREEN — SYMMETRIC 1.22fr / 1fr GLASS SPLIT
+       ========================================================================== */
+    .board-grid {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1.22fr 1fr;
+      gap: 18px;
+      overflow: hidden;
+    }
+
+    .board-left-panel {
+      height: 100%;
+      min-height: 0;
+      padding: 18px 20px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      overflow: hidden;
+    }
+
+    .board-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--gold-border);
+      flex-shrink: 0;
+    }
+
+    .board-title {
+      font-family: var(--font-bn-serif);
+      font-size: 1.14rem;
+      font-weight: 700;
+      color: var(--crimson);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    [data-theme="dark"] .board-title { color: var(--gold-light); }
+
+    .board-summary-pill {
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--glass-inner);
+      border: 1px solid var(--gold-border);
+      font-family: var(--font-bn);
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    /* Operator-only slim search & filter bar */
+    .board-tools {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .board-search {
+      flex: 1;
+      padding: 7px 13px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--gold-border);
+      background: var(--glass-input);
+      font-size: 0.8rem;
+      outline: none;
+    }
+    .board-search:focus { border-color: var(--crimson); }
+
+    .f-pills {
+      display: flex;
+      gap: 5px;
+    }
+
+    .f-pill {
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--gold-border);
+      background: var(--glass-strong);
+      color: var(--text-secondary);
+      font-family: var(--font-bn);
+      font-size: 0.73rem;
+      font-weight: 700;
+    }
+
+    .f-pill.active {
+      background: var(--crimson);
+      color: #FFFDF9;
+      border-color: var(--crimson);
+    }
+
+    /* Elevated Top 3 Visual Podium [ 2nd | 1st | 3rd ] */
+    .podium-stage {
+      display: grid;
+      grid-template-columns: 1fr 1.18fr 1fr;
+      align-items: end;
+      gap: 11px;
+      flex-shrink: 0;
+    }
+
+    .podium-card {
+      position: relative;
+      background: var(--glass-strong);
+      border: 1.2px solid var(--gold-border);
+      box-shadow: var(--glass-shadow-sm);
+      border-radius: var(--radius-lg);
+      padding: 12px 10px 11px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.22s var(--ease-glide), border-color 0.22s ease;
+    }
+
+    .podium-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+    }
+
+    .podium-card.selected {
+      border-color: var(--crimson);
+      box-shadow: 0 0 0 2px var(--crimson-soft), var(--glass-shadow-sm);
+    }
+
+    .podium-card.p1 {
+      order: 2;
+      padding: 16px 12px 14px;
+      border: 1.6px solid var(--gold);
+      background: linear-gradient(180deg, var(--gold-soft), var(--glass-strong) 62%);
+    }
+    .podium-card.p2 { order: 1; }
+    .podium-card.p3 { order: 3; }
+
+    .podium-ribbon {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: var(--radius-pill);
+      font-family: var(--font-bn);
+      font-size: 0.68rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+      background: var(--glass-inner);
+      border: 1px solid var(--gold-border);
+      color: var(--text-secondary);
+    }
+
+    .p1 .podium-ribbon {
+      background: linear-gradient(135deg, #E6C36A, #C29132);
+      color: #231108;
+      border-color: transparent;
+    }
+
+    .podium-name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-top: 4px;
+    }
+    .p1 .podium-name { font-size: 1.14rem; }
+    .p2 .podium-name, .p3 .podium-name { font-size: 0.96rem; }
+
+    .podium-meta {
+      font-family: var(--font-bn);
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .podium-amt {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--crimson);
+      margin-top: 4px;
+    }
+    [data-theme="dark"] .podium-amt { color: var(--gold-light); }
+    .p1 .podium-amt { font-size: 1.32rem; }
+    .p2 .podium-amt, .p3 .podium-amt { font-size: 1.08rem; }
+
+    /* ONLY Scrollable Guest Feed (4th Position Onwards) */
+    .feed-scroll {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      padding-right: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .feed-scroll::-webkit-scrollbar { width: 5px; }
+    .feed-scroll::-webkit-scrollbar-track { background: transparent; }
+    .feed-scroll::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, var(--crimson), var(--gold));
+      border-radius: 99px;
+    }
+
+    .guest-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 13px;
+      border-radius: var(--radius-md);
+      background: var(--glass-strong);
+      border: 1px solid var(--gold-border);
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+    }
+
+    .guest-row:hover {
+      transform: translateX(2px);
+      border-color: var(--gold);
+    }
+
+    .guest-row.selected {
+      border-color: var(--crimson);
+      background: var(--crimson-soft);
+    }
+
+    .guest-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .pos-badge {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--glass-inner);
+      border: 1px solid var(--gold-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: var(--text-secondary);
+      flex-shrink: 0;
+    }
+
+    .guest-name {
+      font-weight: 700;
+      font-size: 0.89rem;
+      color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .guest-sub {
+      font-family: var(--font-bn);
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .guest-right {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      flex-shrink: 0;
+    }
+
+    .mini-tier-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      font-family: var(--font-bn);
+      font-size: 0.7rem;
+      font-weight: 700;
+      border: 1px solid var(--gold-border);
+    }
+
+    .guest-amt {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--crimson);
+      min-width: 72px;
+      text-align: right;
+    }
+    [data-theme="dark"] .guest-amt { color: var(--gold-light); }
+
+    .row-icon-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      background: var(--glass-inner);
+      border: 1px solid transparent;
+      transition: all 0.16s ease;
+    }
+
+    .row-icon-btn:hover {
+      border-color: var(--gold);
+      color: var(--crimson);
+    }
+
+    /* ==========================================================================
+       10. GLASS MODALS & TIERED CERTIFICATES ("সম্মাননা সনদ")
+       ========================================================================== */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(16, 5, 9, 0.72);
+      backdrop-filter: blur(12px);
+      z-index: 1200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .modal-overlay.open { display: flex; }
+
+    .modal-box {
+      background: var(--glass-strong);
+      backdrop-filter: blur(26px);
+      border: 1.5px solid var(--gold-border-strong);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--glass-shadow);
+      width: 100%;
+      max-width: 840px;
+      max-height: 92dvh;
+      overflow-y: auto;
+      padding: 22px 26px;
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--gold-border);
+    }
+
+    .modal-title {
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      font-weight: 700;
+    }
+
+    .modal-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--glass-inner);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-close:hover { background: var(--crimson); color: #FFFDF9; }
+
+    /* Certificate Variants */
+    .cert-sheet {
+      position: relative;
+      border-radius: 14px;
+      padding: 34px 38px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .cert-honored, .cert-bronze {
+      background: #FFFDF9;
+      color: #271116;
+      border: 2px solid #C84B31;
+      outline: 1px solid rgba(140, 22, 42, 0.25);
+      outline-offset: -9px;
+    }
+
+    .cert-silver {
+      background: linear-gradient(180deg, #FFFFFF, #F1F5F9);
+      color: #271116;
+      border: 3px solid #94A3B8;
+      outline: 1.5px solid #C89B3C;
+      outline-offset: -11px;
+    }
+
+    .cert-gold {
+      background: radial-gradient(circle at 50% 0%, #FFFDF5, #F9ECD0);
+      color: #271116;
+      border: 4px solid #D4AF37;
+      outline: 2px solid #8C162A;
+      outline-offset: -12px;
+    }
+
+    .cert-platinum {
+      background: linear-gradient(145deg, #F8FAFC, #E2E8F0 52%, #F1F5F9);
+      color: #1E293B;
+      border: 4px solid #0EA5A4;
+      outline: 2px solid #8C162A;
+      outline-offset: -12px;
+    }
+
+    .cert-diamond {
+      background:
+        radial-gradient(circle at 50% 10%, rgba(230, 195, 106, 0.26), transparent 52%),
+        linear-gradient(145deg, #270710 0%, #4C0C1D 48%, #18050A 100%);
+      color: #FBF4E6;
+      border: 4px solid #E6C36A;
+      outline: 2px double rgba(230, 195, 106, 0.80);
+      outline-offset: -13px;
+      box-shadow: inset 0 0 64px rgba(230, 195, 106, 0.18);
+    }
+
+    .cert-ribbon {
+      display: inline-block;
+      padding: 5px 22px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, #8C162A, #5E0B1A);
+      color: #F8E5B8;
+      border: 1px solid #E6C36A;
+      font-family: var(--font-bn);
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .cert-diamond .cert-ribbon {
+      background: linear-gradient(135deg, #E6C36A, #BA8A2D);
+      color: #270710;
+    }
+
+    .cert-couple {
+      font-family: var(--font-display);
+      font-size: clamp(1.36rem, 2.5vw, 1.88rem);
+      font-weight: 700;
+      color: #8C162A;
+    }
+    .cert-diamond .cert-couple { color: #F6DF9F; }
+
+    .cert-guest {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      font-weight: 700;
+      margin: 10px 0 4px;
+      padding: 0 24px 5px;
+      display: inline-block;
+      border-bottom: 1.5px solid rgba(200, 155, 60, 0.58);
+    }
+
+    .cert-amt {
+      display: inline-block;
+      margin: 10px 0 12px;
+      padding: 6px 26px;
+      border-radius: 10px;
+      background: rgba(140, 22, 42, 0.08);
+      border: 1px solid rgba(200, 155, 60, 0.55);
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #8C162A;
+    }
+    .cert-diamond .cert-amt {
+      background: rgba(230, 195, 106, 0.14);
+      border-color: #E6C36A;
+      color: #F6DF9F;
+    }
+
+    .cert-foot {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(200, 155, 60, 0.36);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      font-size: 0.78rem;
+      text-align: left;
+    }
+
+    .modal-foot {
+      margin-top: 16px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      background: var(--crimson);
+      color: #FFFDF9;
+      border: 1px solid var(--gold-light);
+      box-shadow: var(--glass-shadow);
+      font-family: var(--font-bn);
+      font-size: 0.84rem;
+      font-weight: 700;
+      z-index: 2500;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.28s var(--ease-glide);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* ==========================================================================
+       11. RESPONSIVE (< 960px) & PRINT
+       ========================================================================== */
+    @media (max-width: 959px) {
+      html, body, .app-shell, .stage, .board-grid {
+        height: auto;
+        overflow: auto;
+      }
+      .app-shell { width: 96vw; margin: 10px auto 24px; }
+      .masthead { grid-template-columns: 1fr; justify-items: center; gap: 10px; }
+      .masthead-left, .masthead-right { justify-content: center; flex-wrap: wrap; }
+      .entry-stage.is-split { flex-direction: column; }
+      .entry-stage.is-split .entry-form-col,
+      .entry-stage.is-split .entry-spotlight-col { width: 100%; height: auto; }
+      .board-grid { grid-template-columns: 1fr; }
+      .feed-scroll { max-height: 380px; }
+      .form-grid-2 { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      @page { size: landscape; margin: 10mm; }
+      body * { visibility: hidden; }
+      #certMount, #certMount * { visibility: visible; }
+      #certMount {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      #certMount .cert-sheet { width: 100%; box-shadow: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <!-- ==================== MULTI-LAYERED BRIDAL BACKDROP ==================== -->
+  <div class="backdrop-layer" aria-hidden="true">
+    <div class="aurora-orb orb-crimson"></div>
+    <div class="aurora-orb orb-gold"></div>
+    <div class="aurora-orb orb-rose"></div>
+    <div class="aurora-orb orb-ruby-tr"></div>
+
+    <!-- Corner & Center Bengali Alpana / Mandala SVGs (Blurring Through Glass) -->
+    <svg class="mandala-bg mandala-tl" viewBox="0 0 200 200" fill="none">
+      <circle cx="100" cy="100" r="92" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
+      <circle cx="100" cy="100" r="70" stroke="currentColor" stroke-width="1.2"/>
+      <circle cx="100" cy="100" r="42" stroke="currentColor" stroke-width="1"/>
+      <path d="M100 8 C114 48 152 86 192 100 C152 114 114 152 100 192 C86 152 48 114 8 100 C48 86 86 48 100 8 Z" stroke="currentColor" stroke-width="1.2"/>
+      <path d="M35 35 C72 56 128 56 165 35 C144 72 144 128 165 165 C128 144 72 144 35 165 C56 128 56 72 35 35 Z" stroke="currentColor" stroke-width="1"/>
+    </svg>
+
+    <svg class="mandala-bg mandala-br" viewBox="0 0 200 200" fill="none">
+      <circle cx="100" cy="100" r="92" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4"/>
+      <circle cx="100" cy="100" r="68" stroke="currentColor" stroke-width="1.2"/>
+      <path d="M100 10 C116 52 148 84 190 100 C148 116 116 148 100 190 C84 148 52 116 10 100 C52 84 84 52 100 10 Z" stroke="currentColor" stroke-width="1.2"/>
+      <path d="M36 36 C74 58 126 58 164 36 C142 74 142 126 164 164 C126 142 74 142 36 164 C58 126 58 74 36 36 Z" stroke="currentColor" stroke-width="1"/>
+    </svg>
+
+    <svg class="mandala-bg mandala-center" viewBox="0 0 200 200" fill="none">
+      <circle cx="100" cy="100" r="90" stroke="currentColor" stroke-width="0.9" stroke-dasharray="3 5"/>
+      <path d="M100 14 C112 56 144 88 186 100 C144 112 112 144 100 186 C88 144 56 112 14 100 C56 88 88 56 100 14 Z" stroke="currentColor" stroke-width="1"/>
+    </svg>
+
+    <!-- Floating Golden Sparkles -->
+    <div class="sparkle-layer" id="sparkleLayer"></div>
+  </div>
+
+  <!-- Celebration Balloons & Confetti Canvas -->
+  <canvas id="celebrationCanvas"></canvas>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Subtle Hover-Only Exit Controls for 2nd Screen Preview -->
+  <div class="ghost-exit">
+    <button type="button" class="g-pill" onclick="toggleFullscreen()">⛶ Fullscreen</button>
+    <button type="button" class="g-pill" onclick="exitCleanPreview()">✕ Exit (ESC)</button>
+  </div>
+
+  <!-- ==================== WIDE BALANCED 100dvh SHELL ==================== -->
+  <div class="app-shell">
+
+    <!-- CENTERED ROYAL WEDDING MASTHEAD -->
+    <header class="glass-panel masthead">
+      <div class="masthead-left">
+        <!-- Operator View Toggle -->
+        <nav class="nav-segment operator-only" aria-label="Primary Views">
+          <button id="navEntry" type="button" class="nav-pill active" onclick="switchView('entry')">📝 এন্ট্রি ডেস্ক</button>
+          <button id="navBoard" type="button" class="nav-pill" onclick="switchView('board')">🏆 সম্মাননা তালিকা</button>
+        </nav>
+
+        <!-- Broadcast-Only LIVE Badge -->
+        <div class="live-badge broadcast-only">
+          <span class="live-dot"></span> LIVE
+        </div>
+      </div>
+
+      <div class="masthead-center">
+        <div class="masthead-eyebrow">
+          <span class="eyebrow-line"></span>
+          <span id="mastheadEyebrowText">শুভ বিবাহোত্তর সংবর্ধনা • WEDDING RECEPTION SALAMI REGISTRY</span>
+          <span class="eyebrow-line r"></span>
+        </div>
+        <h1 class="couple-title">Md. Abdullah Sheikh <span class="heart">♥</span> Sumiya Afrin Liya</h1>
+      </div>
+
+      <div class="masthead-right">
+        <!-- Operator Controls -->
+        <div class="g-pill operator-only" title="Total Collected Salami">
+          <span id="headerTotalVal" class="tabular">৳০</span>
+          <button id="privacyEye" type="button" onclick="togglePrivacy()" style="font-size:0.86rem;margin-left:2px;">👁️</button>
+        </div>
+        <button type="button" class="g-pill accent operator-only" onclick="openSecondScreen()" title="Open Clean 2nd Screen in New Tab">📺 2nd Screen</button>
+        <button id="soundBtn" type="button" class="g-pill sq operator-only" onclick="toggleSound()" title="Toggle Celebration Sound">🔊</button>
+        <button id="themeBtn" type="button" class="g-pill sq operator-only" onclick="toggleTheme()" title="Toggle Dark / Light Mode">🌙</button>
+        <button type="button" class="g-pill operator-only" onclick="openSyncModal()" title="Google Form Sync & Data">
+          <span id="syncDot" class="sync-dot"></span><span>⚙️ Sync</span>
+        </button>
+
+        <!-- Broadcast-Only Guest Count Pill -->
+        <div id="broadcastGuestCount" class="guest-count-pill broadcast-only tabular">অতিথি: ০ জন</div>
+      </div>
+    </header>
+
+    <!-- ==================== MAIN STAGE ==================== -->
+    <main class="stage">
+
+      <!-- VIEW 1: ENTRY DESK -->
+      <section id="viewEntry" class="view-pane active">
+        <div id="entryStage" class="entry-stage">
+
+          <!-- Left / Centered Entry Form Glass Card -->
+          <div class="entry-form-col">
+            <div class="glass-panel form-card">
+              <div class="card-corner tl" data-corner="1"></div>
+              <div class="card-corner tr" data-corner="1"></div>
+              <div class="card-corner bl" data-corner="1"></div>
+              <div class="card-corner br" data-corner="1"></div>
+
+              <div class="welcome-ribbon">✦ স্বাগতম • বিবাহোত্তর সংবর্ধনা ✦</div>
+
+              <div class="form-header">
+                <h2 class="form-title">সালামী নিবন্ধন • Salami Entry Desk</h2>
+                <p class="form-subtitle">অতিথির তথ্য ও সালামীর পরিমাণ লিখে সম্মাননা প্রদর্শন করুন</p>
+              </div>
+
+              <form id="salamiForm" autocomplete="off">
+                <div class="form-grid-2">
+                  <div>
+                    <label class="field-label" for="guestName"><span>অতিথির নাম *</span><span class="en">Guest Name</span></label>
+                    <input id="guestName" class="field-input" type="text" placeholder="যেমন: আলহাজ্ব মোঃ রফিকুল ইসলাম" required />
+                  </div>
+                  <div>
+                    <label class="field-label" for="guestAddress"><span>ঠিকানা *</span><span class="en">Address</span></label>
+                    <input id="guestAddress" class="field-input" type="text" placeholder="যেমন: মিরপুর-১০, ঢাকা" required />
+                  </div>
+                  <div>
+                    <label class="field-label" for="guestAmount"><span>সালামীর পরিমাণ (৳) *</span><span class="en">Amount BDT</span></label>
+                    <div class="amount-wrap">
+                      <span class="taka-sign">৳</span>
+                      <input id="guestAmount" class="field-input tabular" type="number" min="1" step="1" placeholder="1000" required />
+                    </div>
+                  </div>
+                  <div>
+                    <label class="field-label" for="guestRemark"><span>সম্পর্ক / মন্তব্য</span><span class="en">Relation / Remark</span></label>
+                    <input id="guestRemark" class="field-input" type="text" placeholder="যেমন: বন্ধু, মামা, কলিগ" />
+                  </div>
+                </div>
+
+                <!-- Quick-Fill Glass Chips -->
+                <div class="quick-chips">
+                  <button type="button" class="q-chip tabular" onclick="setQuickAmount(1000)">৳১,০০০</button>
+                  <button type="button" class="q-chip tabular" onclick="setQuickAmount(2000)">৳২,০০০</button>
+                  <button type="button" class="q-chip tabular" onclick="setQuickAmount(3500)">৳৩,৫০০</button>
+                  <button type="button" class="q-chip tabular" onclick="setQuickAmount(5000)">৳৫,০০০</button>
+                  <button type="button" class="q-chip tabular" onclick="setQuickAmount(8000)">৳৮,০০০</button>
+                  <button type="button" class="q-chip tabular" onclick="setQuickAmount(10000)">৳১০,০০০</button>
+                </div>
+
+                <!-- Real-Time Red-to-Green Honor Meter -->
+                <div class="meter-card">
+                  <div class="meter-head">
+                    <span class="meter-caption">তাৎক্ষণিক সম্মাননা স্তর সূচক</span>
+                    <span id="meterPill" class="meter-pill">পরিমাণ লিখুন</span>
+                  </div>
+                  <div class="meter-track-wrap">
+                    <div class="meter-track"></div>
+                    <div id="meterFill" class="meter-fill"></div>
+                    <div id="meterThumb" class="meter-thumb"></div>
+                  </div>
+                  <div class="meter-ticks">
+                    <span>৳১,০০০ ব্রোঞ্জ</span>
+                    <span>৳২,০০০ সিলভার</span>
+                    <span>৳৩,৫০০ গোল্ড</span>
+                    <span>৳৫,০০০ প্লাটিনাম</span>
+                    <span>৳৮,০০০+ ডায়মন্ড</span>
+                  </div>
+                  <div id="meterHint" class="meter-hint">
+                    সালামীর পরিমাণ লিখলে সম্মাননা স্তর ও পরবর্তী ধাপ সাথে সাথে দেখাবে।
+                  </div>
+                </div>
+
+                <button type="submit" class="btn-submit">✨ সালামী গ্রহণ ও সম্মাননা প্রদর্শন করুন • Record Salami</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Right Congratulation Spotlight (Unfolds on Submit) -->
+          <div class="entry-spotlight-col">
+            <div id="entrySpotlightMount" style="width:100%;height:100%;display:flex;"></div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- VIEW 2: HONOR BOARD & ULTRA-CLEAN 2ND SCREEN -->
+      <section id="viewBoard" class="view-pane">
+        <div class="board-grid">
+
+          <!-- Left Glass Panel: Honor Board -->
+          <div class="glass-panel board-left-panel">
+            <div class="card-corner tl" data-corner="1"></div>
+            <div class="card-corner tr" data-corner="1"></div>
+
+            <div class="board-head">
+              <div class="board-title">🏆 সম্মাননা তালিকা • Honor Roll</div>
+              <div id="boardSummaryPill" class="board-summary-pill tabular">মোট অতিথি: ০ জন</div>
+            </div>
+
+            <!-- Operator-Only Search & Tier Filters -->
+            <div class="board-tools operator-only">
+              <input id="boardSearch" class="board-search" type="search" placeholder="অতিথির নাম বা ঠিকানা খুঁজুন..." oninput="renderBoard()" />
+              <div class="f-pills">
+                <button type="button" class="f-pill active" onclick="setTierFilter('all', this)">সকল</button>
+                <button type="button" class="f-pill" onclick="setTierFilter('diamond', this)">ডায়মন্ড</button>
+                <button type="button" class="f-pill" onclick="setTierFilter('platinum', this)">প্লাটিনাম</button>
+                <button type="button" class="f-pill" onclick="setTierFilter('gold', this)">গোল্ড</button>
+              </div>
+            </div>
+
+            <!-- Elevated Top 3 Visual Podium -->
+            <div id="podiumMount" class="podium-stage"></div>
+
+            <!-- Scrollable 4th+ Guest Feed -->
+            <div id="feedScrollMount" class="feed-scroll"></div>
+          </div>
+
+          <!-- Right Glass Panel: Live Congratulation Spotlight -->
+          <div style="height:100%;min-height:0;display:flex;">
+            <div id="boardSpotlightMount" style="width:100%;height:100%;display:flex;"></div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ==================== MODAL 1: TIERED CERTIFICATE ==================== -->
+  <div id="certModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 class="modal-title">সম্মাননা সনদ • Official Wedding Honor Certificate</h2>
+        <button type="button" class="modal-close" onclick="closeCertModal()">✕</button>
+      </div>
+      <div id="certMount"></div>
+      <div class="modal-foot">
+        <button type="button" class="btn-ghost" onclick="closeCertModal()">বন্ধ করুন</button>
+        <button type="button" class="btn-gold" onclick="downloadCertificatePNG()">⬇️ Download High-Res PNG</button>
+        <button type="button" class="btn-submit" style="width:auto;padding:10px 20px;" onclick="window.print()">🖨️ Print Certificate</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL 2: GOOGLE FORM SYNC & DATA ==================== -->
+  <div id="syncModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-box" style="max-width:650px;">
+      <div class="modal-head">
+        <h2 class="modal-title">⚙️ Google Form Sync &amp; Data Manager</h2>
+        <button type="button" class="modal-close" onclick="closeSyncModal()">✕</button>
+      </div>
+
+      <div style="padding:12px 14px;border-radius:12px;background:var(--glass-inner);border:1px solid var(--gold-border);margin-bottom:14px;">
+        <div style="font-size:0.8rem;font-weight:700;margin-bottom:6px;">⚡ Smart Google Form Link Parser</div>
+        <div style="display:flex;gap:8px;">
+          <input id="prefillPaste" class="field-input" type="url" placeholder="Paste Google Form 'Get pre-filled link' here..." style="font-size:0.8rem;padding:8px 10px;" />
+          <button type="button" class="btn-gold" style="padding:8px 13px;font-size:0.78rem;white-space:nowrap;" onclick="autoParseGoogleForm()">Auto-Parse</button>
+        </div>
+      </div>
+
+      <label style="display:flex;align-items:center;gap:8px;font-size:0.86rem;font-weight:700;margin-bottom:10px;cursor:pointer;">
+        <input id="gfEnabled" type="checkbox" style="width:16px;height:16px;accent-color:var(--crimson);" />
+        <span>Enable Automatic Silent Google Form Sync on Submit</span>
+      </label>
+
+      <div style="margin-bottom:10px;">
+        <label class="field-label" for="gfUrl"><span>Form Action URL</span><span class="en">ends with /formResponse</span></label>
+        <input id="gfUrl" class="field-input" type="url" placeholder="https://docs.google.com/forms/d/e/.../formResponse" />
+      </div>
+
+      <div class="form-grid-2">
+        <div><label class="field-label" for="gfName"><span>Name Entry ID</span></label><input id="gfName" class="field-input" type="text" placeholder="entry.123456" /></div>
+        <div><label class="field-label" for="gfAddress"><span>Address Entry ID</span></label><input id="gfAddress" class="field-input" type="text" placeholder="entry.234567" /></div>
+        <div><label class="field-label" for="gfAmount"><span>Amount Entry ID</span></label><input id="gfAmount" class="field-input" type="text" placeholder="entry.345678" /></div>
+        <div><label class="field-label" for="gfRemark"><span>Remark Entry ID</span></label><input id="gfRemark" class="field-input" type="text" placeholder="entry.456789" /></div>
+      </div>
+
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">
+        <button type="button" class="btn-submit" style="flex:1;padding:10px 14px;" onclick="saveSyncSettings()">Save Sync Settings</button>
+        <button type="button" class="btn-gold" onclick="exportCSV()">📥 Export Excel CSV</button>
+      </div>
+
+      <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--gold-border);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="btn-ghost" onclick="loadSampleGuests(true)">✨ Load Sample Data</button>
+        <button id="clearBtn" type="button" class="btn-ghost" style="color:var(--crimson);border-color:var(--crimson);" onclick="clearAllEntries()">🗑️ Reset All Data</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       JAVASCRIPT APPLICATION ENGINE
+       ======================================================================== -->
+  <script>
+    const STORAGE_KEY  = 'abdullah_liya_salami_v4';
+    const INIT_KEY     = 'abdullah_liya_init_v4';
+    const SETTINGS_KEY = 'abdullah_liya_settings_v4';
+    const THEME_KEY    = 'abdullah_liya_theme_v4';
+    const SOUND_KEY    = 'abdullah_liya_sound_v4';
+
+    const syncChannel = ('BroadcastChannel' in window)
+      ? new BroadcastChannel('abdullah_liya_salami_v4')
+      : null;
+
+    let entries = [];
+    let activeId = null;
+    let certEntry = null;
+    let tierFilter = 'all';
+    let hideTotal = false;
+    let soundOn = true;
+    let clearArmed = false;
+
+    let gfConfig = { enabled: false, url: '', nameId: '', addressId: '', amountId: '', remarkId: '' };
+
+    /* ========================================================================
+       1. 6 RESPECTFUL WEDDING HONOR TIERS (ZERO GAMING TERMINOLOGY)
+       ======================================================================== */
+    function getTier(amount) {
+      const v = Number(amount) || 0;
+      if (v >= 8000) return { key: 'diamond',  bn: 'রাজকীয় ডায়মন্ড সম্মাননা', en: 'Royal Diamond',  cls: 'tb-diamond',  nextBn: null, nextAmt: null };
+      if (v >= 5000) return { key: 'platinum', bn: 'প্লাটিনাম সম্মাননা',         en: 'Platinum Honor', cls: 'tb-platinum', nextBn: 'রাজকীয় ডায়মন্ড সম্মাননা', nextAmt: 8000 };
+      if (v >= 3500) return { key: 'gold',     bn: 'গোল্ড সম্মাননা',             en: 'Gold Honor',     cls: 'tb-gold',     nextBn: 'প্লাটিনাম সম্মাননা',         nextAmt: 5000 };
+      if (v >= 2000) return { key: 'silver',   bn: 'সিলভার সম্মাননা',           en: 'Silver Honor',   cls: 'tb-silver',   nextBn: 'গোল্ড সম্মাননা',             nextAmt: 3500 };
+      if (v >= 1000) return { key: 'bronze',   bn: 'ব্রোঞ্জ সম্মাননা',           en: 'Bronze Honor',   cls: 'tb-bronze',   nextBn: 'সিলভার সম্মাননা',           nextAmt: 2000 };
+      return              { key: 'honored',    bn: 'শুভেচ্ছা অতিথি',             en: 'Honored Guest',  cls: 'tb-honored',  nextBn: 'ব্রোঞ্জ সম্মাননা',           nextAmt: 1000 };
+    }
+
+    /* ========================================================================
+       2. HANDCRAFTED BESPOKE WEDDING CREST SVGs FOR ALL 6 TIERS
+       ======================================================================== */
+    function getCrestSVG(key, size = 86) {
+      if (key === 'diamond') {
+        return `<svg width="${size}" height="${size}" viewBox="0 0 120 120" fill="none">
+          <defs>
+            <linearGradient id="dg" x1="10" y1="10" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#FFF0C4"/><stop offset=".5" stop-color="#D4AF37"/><stop offset="1" stop-color="#9A6B16"/>
+            </linearGradient>
+            <linearGradient id="dgem" x1="28" y1="26" x2="92" y2="94" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#ECFFF9"/><stop offset=".45" stop-color="#10B981"/><stop offset="1" stop-color="#047857"/>
+            </linearGradient>
+          </defs>
+          <circle cx="60" cy="62" r="51" stroke="url(#dg)" stroke-width="1.5" stroke-dasharray="3 4"/>
+          <circle cx="60" cy="62" r="43" fill="rgba(16,185,129,0.10)" stroke="url(#dg)" stroke-width="2.2"/>
+          <path d="M44 23 L52 11 L60 18 L68 11 L76 23 Z" fill="url(#dg)"/>
+          <polygon points="60,30 88,52 60,94 32,52" fill="url(#dgem)" stroke="#FFFDF9" stroke-width="1.7"/>
+          <line x1="32" y1="52" x2="88" y2="52" stroke="rgba(255,255,255,0.88)" stroke-width="1.4"/>
+          <polyline points="46,30 49,52 60,94 71,52 74,30" stroke="rgba(255,255,255,0.68)" stroke-width="1.2" fill="none"/>
+        </svg>`;
+      }
+      if (key === 'platinum') {
+        return `<svg width="${size}" height="${size}" viewBox="0 0 120 120" fill="none">
+          <circle cx="60" cy="60" r="47" stroke="#0EA5A4" stroke-width="2" stroke-dasharray="4 3"/>
+          <circle cx="60" cy="60" r="39" fill="rgba(14,165,164,0.12)" stroke="#C89B3C" stroke-width="1.7"/>
+          <path d="M42 42 L50 27 L60 36 L70 27 L78 42 Z" fill="#C89B3C"/>
+          <circle cx="60" cy="65" r="16" fill="#F8FAFC" stroke="#0EA5A4" stroke-width="2.4"/>
+          <circle cx="60" cy="65" r="7" fill="#0EA5A4"/>
+        </svg>`;
+      }
+      if (key === 'gold') {
+        return `<svg width="${size}" height="${size}" viewBox="0 0 120 120" fill="none">
+          <circle cx="60" cy="60" r="48" stroke="#D4AF37" stroke-width="2.2"/>
+          <circle cx="60" cy="60" r="40" fill="rgba(212,175,55,0.14)" stroke="#D4AF37" stroke-width="1.4" stroke-dasharray="4 3"/>
+          <path d="M60 22 C66 37 76 42 89 42 C77 51 72 62 72 76 C65 69 55 69 48 76 C48 62 43 51 31 42 C44 42 54 37 60 22 Z" fill="#D4AF37"/>
+          <circle cx="60" cy="58" r="9" fill="#8C162A" stroke="#FFFDF9" stroke-width="1.8"/>
+        </svg>`;
+      }
+      if (key === 'silver') {
+        return `<svg width="${size}" height="${size}" viewBox="0 0 120 120" fill="none">
+          <circle cx="60" cy="60" r="46" stroke="#94A3B8" stroke-width="2.2"/>
+          <circle cx="60" cy="60" r="38" fill="rgba(148,163,184,0.16)" stroke="#C89B3C" stroke-width="1.3"/>
+          <path d="M68 35 A24 24 0 1 0 68 85 A18 18 0 1 1 68 35 Z" fill="#94A3B8"/>
+          <circle cx="72" cy="60" r="5" fill="#C89B3C"/>
+        </svg>`;
+      }
+      if (key === 'bronze') {
+        return `<svg width="${size}" height="${size}" viewBox="0 0 120 120" fill="none">
+          <circle cx="60" cy="60" r="45" fill="rgba(200,75,49,0.13)" stroke="#C84B31" stroke-width="2.2"/>
+          <circle cx="60" cy="60" r="35" stroke="#C84B31" stroke-width="1.2" stroke-dasharray="3 3"/>
+          <path d="M60 34 C69 46 75 53 75 63 C75 71 68.3 77 60 77 C51.7 77 45 71 45 63 C45 53 51 46 60 34 Z" fill="#C84B31"/>
+          <circle cx="60" cy="63" r="5.2" fill="#FFFDF9"/>
+        </svg>`;
+      }
+      return `<svg width="${size}" height="${size}" viewBox="0 0 120 120" fill="none">
+        <circle cx="60" cy="60" r="44" fill="rgba(140,22,42,0.09)" stroke="#C89B3C" stroke-width="1.8"/>
+        <path d="M60 35 C71 48 77 58 60 81 C43 58 49 48 60 35 Z" fill="#B5223B"/>
+        <path d="M60 81 C44 73 36 62 39 50 C50 54 56 64 60 81 Z" fill="#C89B3C" opacity=".78"/>
+        <path d="M60 81 C76 73 84 62 81 50 C70 54 64 64 60 81 Z" fill="#C89B3C" opacity=".78"/>
+      </svg>`;
+    }
+
+    function cornerFiligreeSVG(color = '#C89B3C') {
+      return `<svg viewBox="0 0 36 36" fill="none"><path d="M2 34 V8 C2 4.5 4.5 2 8 2 H34" stroke="${color}" stroke-width="1.6"/><path d="M7 24 V11 C7 8.8 8.8 7 11 7 H24" stroke="${color}" stroke-width="1" opacity=".7"/><circle cx="11.5" cy="11.5" r="1.8" fill="${color}"/></svg>`;
+    }
+
+    /* ========================================================================
+       3. UTILITIES & PERSISTENCE
+       ======================================================================== */
+    function fmtBDT(n) { return '৳ ' + Number(n || 0).toLocaleString('en-IN'); }
+    function esc(s) {
+      return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(window._toastT);
+      window._toastT = setTimeout(() => t.classList.remove('show'), 2800);
+    }
+
+    function loadState() {
+      try {
+        entries = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+        gfConfig = { ...gfConfig, ...JSON.parse(localStorage.getItem(SETTINGS_KEY) || '{}') };
+      } catch (e) { entries = []; }
+    }
+
+    function saveState(broadcast = true, highlightId = null, celebrate = false) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(entries));
+      if (broadcast && syncChannel) {
+        syncChannel.postMessage({ type: 'SALAMI_SYNC', highlightId: highlightId || activeId, celebrate });
+      }
+    }
+
+    /* ========================================================================
+       4. LIVE REAL-TIME RED-TO-GREEN HONOR METER
+       ======================================================================== */
+    function updateMeter() {
+      const val = Number(document.getElementById('guestAmount').value) || 0;
+      const fill = document.getElementById('meterFill');
+      const thumb = document.getElementById('meterThumb');
+      const pill = document.getElementById('meterPill');
+      const hint = document.getElementById('meterHint');
+
+      if (val <= 0) {
+        fill.style.width = '0%';
+        thumb.classList.remove('show');
+        pill.textContent = 'পরিমাণ লিখুন';
+        pill.style.color = '';
+        pill.style.borderColor = '';
+        hint.textContent = 'সালামীর পরিমাণ লিখলে সম্মাননা স্তর ও পরবর্তী ধাপ সাথে সাথে দেখাবে।';
+        return;
+      }
+
+      const ratio = Math.min(val / 8000, 1);
+      const pct = Math.max(6, Math.round(ratio * 100));
+      const hue = Math.round(ratio * 150);
+      const col = `hsl(${hue}, 78%, 40%)`;
+
+      fill.style.width = pct + '%';
+      thumb.style.left = pct + '%';
+      thumb.style.borderColor = col;
+      thumb.style.boxShadow = `0 0 0 4px hsla(${hue}, 78%, 40%, 0.24)`;
+      thumb.classList.add('show');
+
+      const t = getTier(val);
+      pill.textContent = t.bn;
+      pill.style.color = col;
+      pill.style.borderColor = col;
+
+      if (t.nextAmt) {
+        hint.innerHTML = `আরও <strong>${fmtBDT(t.nextAmt - val)}</strong> সালামী যোগ করলে <strong>${t.nextBn}</strong> অর্জন করবেন!`;
+      } else {
+        hint.innerHTML = `💎 <strong style="color:#10B981;">সর্বোচ্চ রাজকীয় ডায়মন্ড সম্মাননা অর্জন করেছেন!</strong>`;
+      }
+    }
+
+    function setQuickAmount(v) {
+      const el = document.getElementById('guestAmount');
+      el.value = v;
+      updateMeter();
+      el.focus();
+    }
+
+    /* ========================================================================
+       5. SHARED CONGRATULATION SPOTLIGHT RENDERER
+       ======================================================================== */
+    function buildSpotlightHTML(entry, isEntryView = false) {
+      const corners = `
+        <div class="card-corner tl">${cornerFiligreeSVG()}</div>
+        <div class="card-corner tr">${cornerFiligreeSVG()}</div>
+        <div class="card-corner bl">${cornerFiligreeSVG()}</div>
+        <div class="card-corner br">${cornerFiligreeSVG()}</div>`;
+
+      if (!entry) {
+        return `<div class="glass-panel spotlight-card">${corners}
+          <div style="font-size:2.2rem;margin-bottom:8px;">💌</div>
+          <div class="spot-heading" style="font-size:1.55rem;">সম্মাননা প্রদর্শনী</div>
+          <p class="spot-sub">নতুন সালামী এন্ট্রি করলে অথবা তালিকা থেকে অতিথিকে নির্বাচন করলে এখানে সম্মাননা প্রদর্শিত হবে।</p>
+        </div>`;
+      }
+
+      const t = getTier(entry.amount);
+      const nudgeHTML = t.nextAmt
+        ? `✨ আরও <strong>${fmtBDT(t.nextAmt - entry.amount)}</strong> সালামী যোগ করলে আপনি <strong>${t.nextBn}</strong> অর্জন করবেন!`
+        : `💎 <strong>সর্বোচ্চ রাজকীয় ডায়মন্ড সম্মাননা অর্জনের জন্য আন্তরিক কৃতজ্ঞতা!</strong>`;
+
+      return `<div class="glass-panel spotlight-card">
+        ${corners}
+        <div class="spot-ribbon">✦ CONGRATULATION • শুভ বিবাহ সম্মাননা ✦</div>
+        <div class="crest-halo">${getCrestSVG(t.key, 92)}</div>
+        <div class="spot-heading">অভিনন্দন!</div>
+        <div class="spot-sub">আপনার সালামী সাদরে গ্রহণ করা হয়েছে</div>
+        <div class="tier-badge ${t.cls}">✦ ${t.bn} (${t.en}) ✦</div>
+
+        <div class="spot-guest-card">
+          <div class="spot-guest-top">
+            <div class="spot-guest-name">${esc(entry.name)}</div>
+            <div class="spot-guest-amount tabular">${fmtBDT(entry.amount)}</div>
+          </div>
+          <div class="spot-meta-grid">
+            <div>
+              <div class="spot-meta-label">ঠিকানা • Address</div>
+              <div class="spot-meta-val">${esc(entry.address || 'ঢাকা, বাংলাদেশ')}</div>
+            </div>
+            <div>
+              <div class="spot-meta-label">সম্পর্ক / মন্তব্য • Remark</div>
+              <div class="spot-meta-val">${esc(entry.remark || 'শুভাকাঙ্ক্ষী')}</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="spot-nudge">${nudgeHTML}</div>
+
+        <div class="spot-actions operator-only">
+          <button type="button" class="btn-gold" onclick="openCertModal('${entry.id}')">📜 সম্মাননা সনদ (Certificate)</button>
+          ${isEntryView ? `<button type="button" class="btn-ghost" onclick="resetCenterView()">✨ নতুন এন্ট্রি</button>` : ''}
+        </div>
+
+        <div class="spot-blessing-footer broadcast-only" style="justify-content:center;">
+          নবদম্পতির পক্ষ থেকে আন্তরিক ধন্যবাদ ও দোয়া প্রার্থনা
+        </div>
+      </div>`;
+    }
+
+    function renderSpotlights(id) {
+      const target = entries.find(e => e.id === id) || entries[entries.length - 1] || null;
+      if (target) activeId = target.id;
+      document.getElementById('entrySpotlightMount').innerHTML = buildSpotlightHTML(target, true);
+      document.getElementById('boardSpotlightMount').innerHTML = buildSpotlightHTML(target, false);
+    }
+
+    /* ========================================================================
+       6. FORM SUBMISSION & CENTER-TO-LEFT GLIDE
+       ======================================================================== */
+    document.getElementById('salamiForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('guestName').value.trim();
+      const address = document.getElementById('guestAddress').value.trim();
+      const amount = Number(document.getElementById('guestAmount').value);
+      const remark = document.getElementById('guestRemark').value.trim();
+
+      if (!name || !address || !amount || amount <= 0) {
+        showToast('অতিথির নাম, ঠিকানা এবং সঠিক পরিমাণ লিখুন');
+        return;
+      }
+
+      const entry = {
+        id: 'g-' + Date.now() + '-' + Math.floor(Math.random() * 999),
+        serial: 'AL-2026-' + String(entries.length + 1).padStart(3, '0'),
+        name,
+        address,
+        amount,
+        remark: remark || 'আন্তরিক শুভেচ্ছা ও দোয়া',
+        timestamp: new Date().toISOString()
+      };
+
+      entries.push(entry);
+      activeId = entry.id;
+      saveState(true, entry.id, true);
+
+      document.getElementById('entryStage').classList.add('is-split');
+
+      renderAll(entry.id);
+      const t = getTier(entry.amount);
+      fireCelebration(t.key);
+      playChime(t.key);
+      syncGoogleForm(entry);
+
+      this.reset();
+      updateMeter();
+    });
+
+    function resetCenterView() {
+      document.getElementById('entryStage').classList.remove('is-split');
+      document.getElementById('guestName').focus();
+    }
+
+    /* ========================================================================
+       7. HONOR BOARD — ELEVATED TOP 3 PODIUM + SCROLLABLE 4TH+ FEED
+       ======================================================================== */
+    function renderBoard() {
+      const total = entries.reduce((s, e) => s + Number(e.amount || 0), 0);
+      document.getElementById('headerTotalVal').textContent = hideTotal ? '৳ •••••' : fmtBDT(total);
+      document.getElementById('boardSummaryPill').textContent = `মোট অতিথি: ${entries.length} জন`;
+      document.getElementById('broadcastGuestCount').textContent = `অতিথি: ${entries.length} জন`;
+
+      const sorted = [...entries].sort((a, b) => b.amount - a.amount || new Date(b.timestamp) - new Date(a.timestamp));
+
+      // Top 3 Visual Podium [ 2nd | 1st | 3rd ]
+      const top3 = sorted.slice(0, 3);
+      const podiumEl = document.getElementById('podiumMount');
+      if (!top3.length) {
+        podiumEl.innerHTML = '';
+      } else {
+        podiumEl.innerHTML = top3.map((g, idx) => {
+          const rank = idx + 1;
+          const t = getTier(g.amount);
+          const ribbon = rank === 1 ? '👑 ১ম সম্মাননা' : rank === 2 ? '🥈 ২য় সম্মাননা' : '🥉 ৩য় সম্মাননা';
+          return `<div class="podium-card p${rank} ${g.id === activeId ? 'selected' : ''}" onclick="selectGuest('${g.id}')">
+            <div class="podium-ribbon">${ribbon}</div>
+            <div>${getCrestSVG(t.key, rank === 1 ? 48 : 38)}</div>
+            <div class="podium-name" title="${esc(g.name)}">${esc(g.name)}</div>
+            <div class="podium-meta">${esc(g.address)} • ${esc(g.remark)}</div>
+            <div class="podium-amt tabular">${fmtBDT(g.amount)}</div>
+          </div>`;
+        }).join('');
+      }
+
+      // 4th+ Scrollable Guest Feed (or Filtered List on Operator View)
+      const isClean = document.body.classList.contains('clean-display');
+      const q = isClean ? '' : (document.getElementById('boardSearch').value || '').trim().toLowerCase();
+      const filtering = !isClean && (q.length > 0 || tierFilter !== 'all');
+
+      let pool = filtering ? sorted : sorted.slice(3);
+      if (!isClean && tierFilter !== 'all') pool = pool.filter(g => getTier(g.amount).key === tierFilter);
+      if (q) pool = pool.filter(g => g.name.toLowerCase().includes(q) || (g.address || '').toLowerCase().includes(q));
+
+      const feedEl = document.getElementById('feedScrollMount');
+      if (!sorted.length) {
+        feedEl.innerHTML = `<div style="margin:auto;text-align:center;padding:24px;color:var(--text-muted);font-family:var(--font-bn);">
+          <div style="font-size:1.6rem;margin-bottom:6px;">💐</div>
+          <div>এখনও কোনো সালামী নিবন্ধন করা হয়নি।</div>
+        </div>`;
+        return;
+      }
+
+      if (!pool.length) {
+        feedEl.innerHTML = `<div style="margin:auto;text-align:center;padding:20px;color:var(--text-muted);font-family:var(--font-bn);font-size:0.84rem;">
+          তালিকায় প্রদর্শনের মতো অতিরিক্ত অতিথি নেই।
+        </div>`;
+        return;
+      }
+
+      feedEl.innerHTML = pool.map(g => {
+        const pos = String(sorted.findIndex(x => x.id === g.id) + 1).padStart(2, '0');
+        const t = getTier(g.amount);
+        return `<div class="guest-row ${g.id === activeId ? 'selected' : ''}" onclick="selectGuest('${g.id}')">
+          <div class="guest-left">
+            <div class="pos-badge tabular">${pos}</div>
+            <div style="min-width:0;">
+              <div class="guest-name">${esc(g.name)}</div>
+              <div class="guest-sub">${esc(g.address)} • ${esc(g.remark)}</div>
+            </div>
+          </div>
+          <div class="guest-right">
+            <span class="mini-tier-pill ${t.cls}">${getCrestSVG(t.key, 16)} ${t.bn}</span>
+            <div class="guest-amt tabular">${fmtBDT(g.amount)}</div>
+            <button type="button" class="row-icon-btn operator-only" title="Certificate" onclick="event.stopPropagation();openCertModal('${g.id}')">📜</button>
+            <button type="button" class="row-icon-btn operator-only" title="Delete" onclick="event.stopPropagation();deleteEntry('${g.id}')">✕</button>
+          </div>
+        </div>`;
+      }).join('');
+    }
+
+    function selectGuest(id) {
+      activeId = id;
+      renderBoard();
+      renderSpotlights(id);
+    }
+
+    function deleteEntry(id) {
+      entries = entries.filter(e => e.id !== id);
+      if (activeId === id) activeId = entries[entries.length - 1]?.id || null;
+      saveState(true, activeId, false);
+      renderAll(activeId);
+      showToast('এন্ট্রি মুছে ফেলা হয়েছে');
+    }
+
+    function setTierFilter(tier, btn) {
+      tierFilter = tier;
+      document.querySelectorAll('.f-pill').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderBoard();
+    }
+
+    function togglePrivacy() {
+      hideTotal = !hideTotal;
+      document.getElementById('privacyEye').textContent = hideTotal ? '🙈' : '👁️';
+      renderBoard();
+    }
+
+    function renderAll(id = activeId) {
+      renderBoard();
+      renderSpotlights(id);
+    }
+
+    /* ========================================================================
+       8. TIERED CERTIFICATES ("সম্মাননা সনদ") & HIGH-RES 1600x1120 PNG DOWNLOAD
+       ======================================================================== */
+    function openCertModal(id) {
+      const e = entries.find(x => x.id === id);
+      if (!e) return;
+      certEntry = e;
+      const t = getTier(e.amount);
+      const showCorners = ['silver', 'gold', 'platinum', 'diamond'].includes(t.key);
+      const cCol = t.key === 'diamond' ? '#E6C36A' : (t.key === 'platinum' ? '#0EA5A4' : '#C89B3C');
+      const dateStr = new Date(e.timestamp).toLocaleDateString('en-GB', { day: '2-digit', month: 'long', year: 'numeric' });
+
+      document.getElementById('certMount').innerHTML = `
+        <div class="cert-sheet cert-${t.key}">
+          ${showCorners ? `
+            <div class="card-corner tl">${cornerFiligreeSVG(cCol)}</div>
+            <div class="card-corner tr">${cornerFiligreeSVG(cCol)}</div>
+            <div class="card-corner bl">${cornerFiligreeSVG(cCol)}</div>
+            <div class="card-corner br">${cornerFiligreeSVG(cCol)}</div>
+          ` : ''}
+          <div class="cert-ribbon">${t.bn} • ${t.en.toUpperCase()}</div>
+          <div style="margin:4px auto 8px;">${getCrestSVG(t.key, t.key === 'diamond' ? 88 : 70)}</div>
+          <div class="cert-couple">Md. Abdullah Sheikh ♥ Sumiya Afrin Liya</div>
+          <div style="font-size:0.72rem;letter-spacing:0.16em;text-transform:uppercase;opacity:0.74;margin-top:2px;">Wedding Reception Official Honor Certificate</div>
+
+          <div style="font-family:var(--font-bn);font-size:0.92rem;margin-top:12px;opacity:0.88;">এই মর্মে সাদরে সম্মাননা প্রদান করা হচ্ছে যে,</div>
+          <div class="cert-guest">${esc(e.name)}</div>
+          <div style="font-size:0.84rem;opacity:0.78;">${esc(e.address)} • ${esc(e.remark)}</div>
+          <div class="cert-amt tabular">${fmtBDT(e.amount)}</div>
+
+          <div style="font-family:var(--font-bn);font-size:0.88rem;max-width:540px;margin:0 auto;opacity:0.9;">
+            “আমাদের শুভ বিবাহ অনুষ্ঠানে আপনার উপস্থিতি, ভালোবাসা ও আন্তরিক দোয়ার জন্য অশেষ কৃতজ্ঞতা।”
+          </div>
+
+          <div class="cert-foot">
+            <div>
+              <div><strong>Receipt ID:</strong> ${esc(e.serial)}</div>
+              <div><strong>Date:</strong> ${dateStr}</div>
+            </div>
+            <div style="text-align:right;">
+              <div style="font-family:var(--font-bn-serif);font-size:1.05rem;font-weight:700;color:${t.key === 'diamond' ? '#F6DF9F' : '#8C162A'};">মোঃ আব্দুল্লাহ শেখ ও সুমাইয়া আফরিন লিয়া</div>
+              <div style="opacity:0.75;">বর ও কনে পক্ষ • Wedding Reception</div>
+            </div>
+          </div>
+        </div>`;
+
+      document.getElementById('certModal').classList.add('open');
+    }
+
+    function closeCertModal() { document.getElementById('certModal').classList.remove('open'); }
+
+    function downloadCertificatePNG() {
+      if (!certEntry) return;
+      const g = certEntry;
+      const t = getTier(g.amount);
+      const isDia = t.key === 'diamond';
+
+      const c = document.createElement('canvas');
+      c.width = 1600;
+      c.height = 1120;
+      const ctx = c.getContext('2d');
+
+      const bg = ctx.createLinearGradient(0, 0, 1600, 1120);
+      if (isDia) { bg.addColorStop(0, '#270710'); bg.addColorStop(0.5, '#4C0C1D'); bg.addColorStop(1, '#18050A'); }
+      else if (t.key === 'gold') { bg.addColorStop(0, '#FFFDF5'); bg.addColorStop(1, '#F9ECD0'); }
+      else if (t.key === 'platinum') { bg.addColorStop(0, '#F8FAFC'); bg.addColorStop(1, '#E2E8F0'); }
+      else if (t.key === 'silver') { bg.addColorStop(0, '#FFFFFF'); bg.addColorStop(1, '#F1F5F9'); }
+      else { bg.addColorStop(0, '#FFFDF9'); bg.addColorStop(1, '#FAF3E8'); }
+
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, 1600, 1120);
+
+      ctx.strokeStyle = isDia || t.key === 'gold' ? '#E6C36A' : (t.key === 'platinum' ? '#0EA5A4' : '#C84B31');
+      ctx.lineWidth = isDia ? 14 : 8;
+      ctx.strokeRect(36, 36, 1528, 1048);
+
+      ctx.strokeStyle = isDia ? 'rgba(230,195,106,0.72)' : '#8C162A';
+      ctx.lineWidth = 3;
+      ctx.strokeRect(58, 58, 1484, 1004);
+
+      ctx.fillStyle = isDia ? '#E6C36A' : '#8C162A';
+      ctx.beginPath();
+      ctx.roundRect(470, 110, 660, 56, 28);
+      ctx.fill();
+
+      ctx.textAlign = 'center';
+      ctx.fillStyle = isDia ? '#270710' : '#F8E5B8';
+      ctx.font = 'bold 24px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText(`${t.bn} • ${t.en.toUpperCase()}`, 800, 146);
+
+      ctx.fillStyle = isDia ? '#F6DF9F' : '#8C162A';
+      ctx.font = 'bold 58px "Playfair Display", Georgia, serif';
+      ctx.fillText('Md. Abdullah Sheikh ♥ Sumiya Afrin Liya', 800, 276);
+
+      ctx.fillStyle = isDia ? 'rgba(251,244,230,0.76)' : '#6E555A';
+      ctx.font = '600 22px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('WEDDING RECEPTION OFFICIAL HONOR CERTIFICATE', 800, 322);
+
+      ctx.fillStyle = isDia ? '#FFFDF9' : '#271116';
+      ctx.font = 'bold 72px "Playfair Display", Georgia, serif';
+      ctx.fillText(g.name, 800, 480);
+
+      ctx.strokeStyle = '#C89B3C';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath(); ctx.moveTo(420, 512); ctx.lineTo(1180, 512); ctx.stroke();
+
+      ctx.fillStyle = isDia ? 'rgba(251,244,230,0.84)' : '#5D4147';
+      ctx.font = '500 28px "Hind Siliguri", sans-serif';
+      ctx.fillText(`${g.address} • ${g.remark}`, 800, 566);
+
+      ctx.fillStyle = isDia ? 'rgba(230,195,106,0.16)' : 'rgba(140,22,42,0.08)';
+      ctx.beginPath(); ctx.roundRect(580, 614, 440, 92, 16); ctx.fill();
+      ctx.strokeStyle = isDia ? '#E6C36A' : 'rgba(200,155,60,0.65)';
+      ctx.lineWidth = 2.5; ctx.stroke();
+
+      ctx.fillStyle = isDia ? '#F6DF9F' : '#8C162A';
+      ctx.font = 'bold 54px "Playfair Display", Georgia, serif';
+      ctx.fillText(fmtBDT(g.amount), 800, 678);
+
+      ctx.fillStyle = isDia ? 'rgba(251,244,230,0.9)' : '#4A3438';
+      ctx.font = '500 26px "Hind Siliguri", sans-serif';
+      ctx.fillText('আমাদের শুভ বিবাহ অনুষ্ঠানে আপনার উপস্থিতি ও আন্তরিক ভালোবাসার জন্য অশেষ কৃতজ্ঞতা।', 800, 796);
+
+      ctx.textAlign = 'left';
+      ctx.fillStyle = isDia ? 'rgba(251,244,230,0.85)' : '#5D4147';
+      ctx.font = 'bold 24px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText(`Receipt ID: ${g.serial}`, 110, 956);
+      ctx.font = '500 22px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText(`Date: ${new Date(g.timestamp).toLocaleDateString('en-GB')}`, 110, 994);
+
+      ctx.textAlign = 'right';
+      ctx.fillStyle = isDia ? '#F6DF9F' : '#8C162A';
+      ctx.font = 'bold 30px "Noto Serif Bengali", serif';
+      ctx.fillText('মোঃ আব্দুল্লাহ শেখ ও সুমাইয়া আফরিন লিয়া', 1490, 956);
+      ctx.fillStyle = isDia ? 'rgba(251,244,230,0.78)' : '#5D4147';
+      ctx.font = '500 21px "Hind Siliguri", sans-serif';
+      ctx.fillText('বর ও কনে পক্ষ • বিবাহোত্তর সংবর্ধনা', 1490, 994);
+
+      const a = document.createElement('a');
+      a.download = `Abdullah-Liya-Certificate-${g.serial}.png`;
+      a.href = c.toDataURL('image/png');
+      a.click();
+      showToast('সম্মাননা সনদ (High-Res PNG) ডাউনলোড হয়েছে!');
+    }
+
+    /* ========================================================================
+       9. CELEBRATION ANIMATIONS (BALLOONS + CONFETTI POPPERS) & HARP CHIME
+       ======================================================================== */
+    const celCanvas = document.getElementById('celebrationCanvas');
+    const celCtx = celCanvas.getContext('2d');
+    let celParts = [];
+    let celLooping = false;
+
+    function sizeCanvas() {
+      celCanvas.width = window.innerWidth;
+      celCanvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', sizeCanvas);
+    sizeCanvas();
+
+    function fireCelebration(tierKey) {
+      const colors = tierKey === 'diamond'
+        ? ['#B5223B', '#E6C36A', '#10B981', '#FBF4EA', '#F6DF9F']
+        : ['#8C162A', '#C89B3C', '#FBF4EA', '#E0788A', '#E6C36A'];
+
+      const cCount = (tierKey === 'diamond' || tierKey === 'platinum') ? 105 : 68;
+      for (let i = 0; i < cCount; i++) {
+        const left = i % 2 === 0;
+        celParts.push({
+          kind: 'confetti',
+          x: left ? 22 : celCanvas.width - 22,
+          y: celCanvas.height - 22,
+          vx: (left ? 1 : -1) * (4 + Math.random() * 11),
+          vy: -(10 + Math.random() * 13),
+          w: 6 + Math.random() * 5,
+          h: 4 + Math.random() * 4,
+          color: colors[i % colors.length],
+          rot: Math.random() * Math.PI * 2,
+          vr: (Math.random() - 0.5) * 0.24,
+          life: 1
+        });
+      }
+
+      const bCount = tierKey === 'diamond' ? 16 : 10;
+      for (let i = 0; i < bCount; i++) {
+        celParts.push({
+          kind: 'balloon',
+          x: 60 + Math.random() * (celCanvas.width - 120),
+          y: celCanvas.height + 40 + Math.random() * 150,
+          vy: -(2.3 + Math.random() * 2.2),
+          rx: 17 + Math.random() * 8,
+          ry: 22 + Math.random() * 10,
+          color: colors[i % colors.length],
+          phase: Math.random() * Math.PI * 2
+        });
+      }
+
+      if (!celLooping) {
+        celLooping = true;
+        requestAnimationFrame(stepCelebration);
+      }
+    }
+
+    function stepCelebration() {
+      celCtx.clearRect(0, 0, celCanvas.width, celCanvas.height);
+      for (let i = celParts.length - 1; i >= 0; i--) {
+        const p = celParts[i];
+        if (p.kind === 'confetti') {
+          p.x += p.vx; p.y += p.vy; p.vy += 0.30; p.vx *= 0.99; p.rot += p.vr; p.life -= 0.008;
+          celCtx.save();
+          celCtx.translate(p.x, p.y); celCtx.rotate(p.rot);
+          celCtx.globalAlpha = Math.max(0, p.life);
+          celCtx.fillStyle = p.color;
+          celCtx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          celCtx.restore();
+          if (p.life <= 0 || p.y > celCanvas.height + 50) celParts.splice(i, 1);
+        } else {
+          p.phase += 0.036; p.x += Math.sin(p.phase) * 0.7; p.y += p.vy;
+          celCtx.save();
+          celCtx.beginPath(); celCtx.ellipse(p.x, p.y, p.rx, p.ry, 0, 0, Math.PI * 2);
+          celCtx.fillStyle = p.color; celCtx.globalAlpha = 0.78; celCtx.fill();
+          celCtx.beginPath(); celCtx.ellipse(p.x - p.rx * 0.3, p.y - p.ry * 0.3, p.rx * 0.2, p.ry * 0.3, -0.4, 0, Math.PI * 2);
+          celCtx.fillStyle = 'rgba(255,255,255,0.48)'; celCtx.fill();
+          celCtx.beginPath(); celCtx.moveTo(p.x, p.y + p.ry); celCtx.lineTo(p.x + Math.sin(p.phase) * 5, p.y + p.ry + 36);
+          celCtx.strokeStyle = 'rgba(200,155,60,0.52)'; celCtx.lineWidth = 1.2; celCtx.stroke();
+          celCtx.restore();
+          if (p.y < -80) celParts.splice(i, 1);
+        }
+      }
+      if (celParts.length > 0) requestAnimationFrame(stepCelebration);
+      else celLooping = false;
+    }
+
+    function playChime(tierKey) {
+      if (!soundOn) return;
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        const ctx = new AC();
+        const now = ctx.currentTime;
+        const notes = tierKey === 'diamond'
+          ? [523.25, 659.25, 783.99, 987.77, 1174.66, 1567.98]
+          : (tierKey === 'platinum' || tierKey === 'gold' ? [523.25, 659.25, 783.99, 1046.5, 1174.66] : [523.25, 659.25, 783.99, 1046.5]);
+
+        notes.forEach((f, idx) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = idx % 2 === 0 ? 'triangle' : 'sine';
+          osc.frequency.setValueAtTime(f, now + idx * 0.08);
+          gain.gain.setValueAtTime(0.0001, now + idx * 0.08);
+          gain.gain.exponentialRampToValueAtTime(0.13, now + idx * 0.08 + 0.025);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.08 + 0.85);
+          osc.connect(gain); gain.connect(ctx.destination);
+          osc.start(now + idx * 0.08); osc.stop(now + idx * 0.08 + 0.9);
+        });
+      } catch (e) {}
+    }
+
+    /* ========================================================================
+       10. GOOGLE FORM SMART PARSER, SILENT SYNC & CSV EXPORT
+       ======================================================================== */
+    function autoParseGoogleForm() {
+      const raw = document.getElementById('prefillPaste').value.trim();
+      if (!raw) { showToast('অনুগ্রহ করে Pre-filled লিংক পেস্ট করুন'); return; }
+      try {
+        const u = new URL(raw);
+        const actionUrl = u.origin + u.pathname.replace(/\/viewform.*$/, '/formResponse');
+        document.getElementById('gfUrl').value = actionUrl;
+        const ids = [];
+        for (const [k] of u.searchParams.entries()) {
+          if (k.startsWith('entry.') && !ids.includes(k)) ids.push(k);
+        }
+        ['gfName', 'gfAddress', 'gfAmount', 'gfRemark'].forEach((elId, i) => {
+          if (ids[i]) document.getElementById(elId).value = ids[i];
+        });
+        document.getElementById('gfEnabled').checked = true;
+        showToast(`${ids.length}টি Google Form ফিল্ড অটো-পার্স হয়েছে!`);
+      } catch (e) {
+        showToast('সঠিক Google Form লিংক দিন');
+      }
+    }
+
+    function syncGoogleForm(entry) {
+      if (!gfConfig.enabled || !gfConfig.url) return;
+      const dot = document.getElementById('syncDot');
+      dot.classList.add('busy');
+      const fd = new FormData();
+      if (gfConfig.nameId) fd.append(gfConfig.nameId, entry.name);
+      if (gfConfig.addressId) fd.append(gfConfig.addressId, entry.address);
+      if (gfConfig.amountId) fd.append(gfConfig.amountId, String(entry.amount));
+      if (gfConfig.remarkId) fd.append(gfConfig.remarkId, entry.remark);
+      fetch(gfConfig.url, { method: 'POST', mode: 'no-cors', body: fd })
+        .finally(() => dot.classList.remove('busy'));
+    }
+
+    function openSyncModal() {
+      document.getElementById('gfEnabled').checked = gfConfig.enabled;
+      document.getElementById('gfUrl').value = gfConfig.url || '';
+      document.getElementById('gfName').value = gfConfig.nameId || '';
+      document.getElementById('gfAddress').value = gfConfig.addressId || '';
+      document.getElementById('gfAmount').value = gfConfig.amountId || '';
+      document.getElementById('gfRemark').value = gfConfig.remarkId || '';
+      clearArmed = false;
+      document.getElementById('clearBtn').textContent = '🗑️ Reset All Data';
+      document.getElementById('syncModal').classList.add('open');
+    }
+
+    function closeSyncModal() { document.getElementById('syncModal').classList.remove('open'); }
+
+    function saveSyncSettings() {
+      gfConfig = {
+        enabled: document.getElementById('gfEnabled').checked,
+        url: document.getElementById('gfUrl').value.trim(),
+        nameId: document.getElementById('gfName').value.trim(),
+        addressId: document.getElementById('gfAddress').value.trim(),
+        amountId: document.getElementById('gfAmount').value.trim(),
+        remarkId: document.getElementById('gfRemark').value.trim()
+      };
+      localStorage.setItem(SETTINGS_KEY, JSON.stringify(gfConfig));
+      closeSyncModal();
+      showToast('Google Form Sync সেটিংস সংরক্ষিত হয়েছে!');
+    }
+
+    function loadSampleGuests(notify = true) {
+      const now = Date.now();
+      entries = [
+        { id: 's1', serial: 'AL-2026-001', name: 'আলহাজ্ব মোঃ রফিকুল ইসলাম', address: 'ধানমন্ডি-৭, ঢাকা', amount: 10000, remark: 'বরপক্ষের বড় মামা — দোয়া ও ভালোবাসা', timestamp: new Date(now - 600000).toISOString() },
+        { id: 's2', serial: 'AL-2026-002', name: 'ইঞ্জিনিয়ার সাইফুল আলম', address: 'উত্তরা সেক্টর-৪, ঢাকা', amount: 8000, remark: 'বিশ্ববিদ্যালয়ের প্রিয় বন্ধু', timestamp: new Date(now - 500000).toISOString() },
+        { id: 's3', serial: 'AL-2026-003', name: 'ডা. ফারহানা ইয়াসমিন', address: 'বনানী, ঢাকা', amount: 5500, remark: 'কনেপক্ষের খালামনি', timestamp: new Date(now - 400000).toISOString() },
+        { id: 's4', serial: 'AL-2026-004', name: 'মোঃ তানভীর হোসেন', address: 'মিরপুর-১০, ঢাকা', amount: 3500, remark: 'অফিস কলিগ', timestamp: new Date(now - 300000).toISOString() },
+        { id: 's5', serial: 'AL-2026-005', name: 'তাহমিদ হাসান', address: 'গুলশান-১, ঢাকা', amount: 2000, remark: 'বরের ছোটবেলার বন্ধু', timestamp: new Date(now - 200000).toISOString() },
+        { id: 's6', serial: 'AL-2026-006', name: 'নাফিসা তাসনিম', address: 'মোহাম্মদপুর, ঢাকা', amount: 1200, remark: 'কনের বান্ধবী — শুভকামনা', timestamp: new Date(now - 100000).toISOString() }
+      ];
+      activeId = entries[0].id;
+      saveState(true, activeId, false);
+      renderAll(activeId);
+      if (notify) {
+        closeSyncModal();
+        showToast('৬ জন নমুনা অতিথি লোড করা হয়েছে!');
+      }
+    }
+
+    function clearAllEntries() {
+      const btn = document.getElementById('clearBtn');
+      if (!clearArmed) {
+        clearArmed = true;
+        btn.textContent = '⚠️ Click Again to Confirm';
+        return;
+      }
+      entries = [];
+      activeId = null;
+      saveState(true, null, false);
+      renderAll(null);
+      resetCenterView();
+      closeSyncModal();
+      showToast('সকল ডেটা রিসেট করা হয়েছে');
+    }
+
+    function exportCSV() {
+      if (!entries.length) { showToast('কোনো ডেটা নেই'); return; }
+      const head = ['Receipt ID', 'Guest Name', 'Address', 'Amount (BDT)', 'Honor Tier', 'Remark', 'Timestamp'];
+      const rows = entries.map(e => {
+        const t = getTier(e.amount);
+        return [e.serial, e.name, e.address, e.amount, `${t.bn} (${t.en})`, e.remark, new Date(e.timestamp).toLocaleString()]
+          .map(v => `"${String(v || '').replace(/"/g, '""')}"`).join(',');
+      });
+      const blob = new Blob(['\uFEFF' + [head.join(','), ...rows].join('\n')], { type: 'text/csv;charset=utf-8;' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'Abdullah-Liya-Wedding-Salami.csv';
+      a.click();
+      showToast('Excel CSV ডাউনলোড হয়েছে!');
+    }
+
+    /* ========================================================================
+       11. NAVIGATION, 2ND SCREEN BROADCAST, THEME & REAL-TIME SYNC
+       ======================================================================== */
+    function switchView(v) {
+      const isBoard = v === 'board';
+      document.getElementById('viewEntry').classList.toggle('active', !isBoard);
+      document.getElementById('viewBoard').classList.toggle('active', isBoard);
+      document.getElementById('navEntry').classList.toggle('active', !isBoard);
+      document.getElementById('navBoard').classList.toggle('active', isBoard);
+      if (isBoard) renderAll(activeId);
+    }
+
+    function openSecondScreen() {
+      const u = new URL(window.location.href);
+      u.searchParams.set('view', 'board');
+      const w = window.open(u.toString(), '_blank');
+      if (!w) enterCleanPreview();
+      else showToast('📺 2nd Screen নতুন ট্যাবে খোলা হয়েছে!');
+    }
+
+    function enterCleanPreview() {
+      document.body.classList.add('clean-display');
+      document.getElementById('mastheadEyebrowText').textContent = 'শুভ বিবাহোত্তর সংবর্ধনা • সম্মাননা পর্ষদ';
+      switchView('board');
+    }
+
+    function exitCleanPreview() {
+      document.body.classList.remove('clean-display');
+      document.getElementById('mastheadEyebrowText').textContent = 'শুভ বিবাহোত্তর সংবর্ধনা • WEDDING RECEPTION SALAMI REGISTRY';
+      if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+      renderAll(activeId);
+    }
+
+    function toggleFullscreen() {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+      else document.exitFullscreen().catch(() => {});
+    }
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && document.body.classList.contains('clean-display')) exitCleanPreview();
+    });
+
+    function applyTheme(theme, broadcast = false) {
+      document.documentElement.setAttribute('data-theme', theme);
+      localStorage.setItem(THEME_KEY, theme);
+      document.getElementById('themeBtn').textContent = theme === 'dark' ? '☀️' : '🌙';
+      if (broadcast && syncChannel) syncChannel.postMessage({ type: 'THEME_SYNC', theme });
+    }
+
+    function toggleTheme() {
+      const next = (document.documentElement.getAttribute('data-theme') || 'light') === 'light' ? 'dark' : 'light';
+      applyTheme(next, true);
+    }
+
+    function toggleSound() {
+      soundOn = !soundOn;
+      localStorage.setItem(SOUND_KEY, soundOn ? '1' : '0');
+      document.getElementById('soundBtn').textContent = soundOn ? '🔊' : '🔇';
+    }
+
+    function handleExternalSync(highlightId, celebrate = true) {
+      loadState();
+      const target = entries.find(e => e.id === highlightId) || entries[entries.length - 1];
+      renderAll(target ? target.id : null);
+      if (target && celebrate) {
+        const t = getTier(target.amount);
+        fireCelebration(t.key);
+        playChime(t.key);
+      }
+    }
+
+    if (syncChannel) {
+      syncChannel.onmessage = (ev) => {
+        if (!ev.data) return;
+        if (ev.data.type === 'SALAMI_SYNC') handleExternalSync(ev.data.highlightId, ev.data.celebrate);
+        if (ev.data.type === 'THEME_SYNC') applyTheme(ev.data.theme, false);
+      };
+    }
+
+    window.addEventListener('storage', (ev) => {
+      if (ev.key === STORAGE_KEY) handleExternalSync(null, true);
+      if (ev.key === THEME_KEY && ev.newValue) applyTheme(ev.newValue, false);
+    });
+
+    /* ========================================================================
+       12. INIT — DECORATIVE CORNERS, SPARKLES & INITIAL SAMPLE DATA
+       ======================================================================== */
+    window.addEventListener('DOMContentLoaded', () => {
+      // Inject corner filigree SVGs
+      document.querySelectorAll('[data-corner="1"]').forEach(el => {
+        el.innerHTML = cornerFiligreeSVG('#C89B3C');
+      });
+
+      // Spawn subtle ambient golden sparkles
+      const spLayer = document.getElementById('sparkleLayer');
+      for (let i = 0; i < 18; i++) {
+        const d = document.createElement('div');
+        d.className = 'sparkle-dot';
+        d.style.left = (6 + Math.random() * 88) + '%';
+        d.style.top = (8 + Math.random() * 84) + '%';
+        d.style.animationDelay = (Math.random() * 6).toFixed(2) + 's';
+        d.style.animationDuration = (4.5 + Math.random() * 4).toFixed(2) + 's';
+        spLayer.appendChild(d);
+      }
+
+      applyTheme(localStorage.getItem(THEME_KEY) || 'light', false);
+      soundOn = localStorage.getItem(SOUND_KEY) !== '0';
+      document.getElementById('soundBtn').textContent = soundOn ? '🔊' : '🔇';
+
+      loadState();
+      if (!localStorage.getItem(INIT_KEY) && entries.length === 0) {
+        localStorage.setItem(INIT_KEY, '1');
+        loadSampleGuests(false);
+      }
+
+      document.getElementById('guestAmount').addEventListener('input', updateMeter);
+
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('view') === 'board') {
+        enterCleanPreview();
+      } else {
+        renderAll();
+      }
+    });
+  </script>
+</body>
+</html>
